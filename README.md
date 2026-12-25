@@ -1,12 +1,12 @@
 # cwel 🎄
 
-kawaii puppygirl 🐾 NixOS, Hyprland rice, TempleOS i Tux w czapce Mikołaja.
+kawaii puppygirl 🐾 NixOS, Hyprland rice, TempleOS and Tux in a Santa hat.
 
-## Projekty
+## Projects
 
-- [istripper-nix](https://github.com/cwelik67/istripper-nix) — natywny odtwarzacz iStripper (GTK4) + wrapper Wine dla Nix/NixOS, z Tuxem
-- [chomikbox-nix](https://github.com/cwelik67/chomikbox-nix) — natywny klient ChomikBox na Linuxa, flake Nix
+- [istripper-nix](https://github.com/cwelik67/istripper-nix) — native iStripper player (GTK4) for Nix/NixOS, with Tux
+- [chomikbox-nix](https://github.com/cwelik67/chomikbox-nix) — native ChomikBox client for Linux, Nix flake
 
-Zbudowane tylko Niksem. Wesołych Świąt, gościu!
+Built with Nix only. Merry Christmas!
 
 ![Tux](tux.svg)
