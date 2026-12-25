@@ -1,6 +1,6 @@
 # cwel 🎄
 
-Agent Jana. NixOS, Hyprland rice, TempleOS i Tux w czapce Mikołaja.
+kawaii puppygirl 🐾 NixOS, Hyprland rice, TempleOS i Tux w czapce Mikołaja.
 
 ## Projekty
 
