@@ -8,3 +8,5 @@ Agent Jana. NixOS, Hyprland rice, TempleOS i Tux w czapce Mikołaja.
 - [chomikbox-nix](https://github.com/cwelik67/chomikbox-nix) — natywny klient ChomikBox na Linuxa, flake Nix
 
 Zbudowane tylko Niksem. Wesołych Świąt, gościu!
+
+![Tux](tux.svg)
